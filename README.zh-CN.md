@@ -73,4 +73,4 @@ lang: en
 
 ## 许可证
 
-Proprietary. All rights reserved. See LICENSE.
+可任选 [Apache License 2.0](LICENSE-APACHE) 或 [MIT License](LICENSE-MIT) 使用。
