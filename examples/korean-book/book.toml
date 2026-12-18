@@ -1,0 +1,5 @@
+title = "러스트로 만드는 작은 도구들"
+author = "민호"
+language = "ko"
+description = "ebookify 예제 책이에요."
+chapters = ["01-시작하기.md", "02-파일-다루기.md", "10-마무리.md"]

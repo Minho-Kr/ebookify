@@ -1,0 +1,30 @@
+[package]
+name = "ebookify"
+version = "0.1.0"
+edition = "2021"
+authors = ["Minho"]
+description = "Markdown to EPUB 3 in one command, with generated covers, auto TOC, footnotes, CJK support and a built-in EPUB checker"
+license = "LicenseRef-Proprietary"
+repository = "https://github.com/Minho-Kr/ebookify"
+publish = false
+
+[lib]
+name = "ebookify"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ebookify"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+pulldown-cmark = { version = "0.13", default-features = false, features = ["html"] }
+quick-xml = "0.37"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+
+[profile.release]
+strip = true
+lto = true
